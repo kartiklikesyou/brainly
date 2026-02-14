@@ -123,7 +123,7 @@ app.post("/api/v1/content", middleware_1.userMiddleware, (req, res) => __awaiter
     }
     catch (e) {
         res.status(500).json({
-            msg: "Internal Servor Error"
+            msg: "Internal Server Error"
         });
     }
 }));
